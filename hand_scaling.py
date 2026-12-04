@@ -61,4 +61,6 @@ plt.legend(handles[::-1], labels[::-1],
 plt.grid(True, alpha=0.3)
 # plt.yscale("log")
 plt.tight_layout()
+plt.savefig("hand_scaling.pdf")
 plt.show()
+
